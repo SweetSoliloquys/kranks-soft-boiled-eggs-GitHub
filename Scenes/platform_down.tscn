@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dtecjo7wnxdgb"]
+
+[ext_resource type="Texture2D" uid="uid://dblqyr0pyqaq3" path="res://Assets/One Way Platforms Krank.jpg" id="1_akyo5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eh7ly"]
+size = Vector2(16, 16)
+
+[node name="platform down" type="AnimatableBody2D" unique_id=1226529588]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1639276728]
+z_index = 4
+texture = ExtResource("1_akyo5")
+region_enabled = true
+region_rect = Rect2(32, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=289346467]
+shape = SubResource("RectangleShape2D_eh7ly")
+one_way_collision = true
+one_way_collision_margin = 16.0
+one_way_collision_direction = Vector2(0, -1)

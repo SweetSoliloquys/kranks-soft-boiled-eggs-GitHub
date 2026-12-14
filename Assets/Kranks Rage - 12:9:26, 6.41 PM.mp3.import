@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dke1xqh23kqda"
+path="res://.godot/imported/Kranks Rage - 12:9:26, 6.41 PM.mp3-a5b3f9004014f8e09d672bd9fdaa75c5.mp3str"
+
+[deps]
+
+source_file="res://Assets/Kranks Rage - 12:9:26, 6.41 PM.mp3"
+dest_files=["res://.godot/imported/Kranks Rage - 12:9:26, 6.41 PM.mp3-a5b3f9004014f8e09d672bd9fdaa75c5.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
